@@ -1,9 +1,4 @@
-
----
-
-### `environment.yml`
-```yaml
-name: logistics-sr-analysis
+name: logistics-ops
 channels:
   - conda-forge
 dependencies:
@@ -15,5 +10,4 @@ dependencies:
   - pyyaml
   - matplotlib
   - scikit-learn
-  - pip:
-      - rich
+  - rich

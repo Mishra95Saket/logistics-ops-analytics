@@ -1,0 +1,12 @@
+feature,corr_with_late
+late,1.0
+days_late,0.6803408393959333
+distance_miles,0.2549502738638445
+ship_month,0.0575031155439051
+origin_congestion_factor,0.05634420610313639
+dest_congestion_factor,0.055623597493581485
+had_weather_shock,0.04558486744617369
+ship_weekday,0.03093484486348532
+weight_lbs,0.000762911048690791
+packages,-8.344030893337538e-05
+cost_per_mile,-0.0723598432942806
